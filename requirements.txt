@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+ollama
+faiss-cpu
+numpy
+requests
+tqdm
+nltk
+python-dotenv
+python-multipart
+python-docx
+PyPDF2
+nltk
+langgraph
+

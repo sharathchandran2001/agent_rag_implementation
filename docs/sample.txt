@@ -1,0 +1,15 @@
+Introduction
+Predicting stock prices has always been a fascinating — and challenging — problem. With the explosion of data and AI, we can now combine traditional Machine Learning (ML) with AI-driven sentiment analysis to create smarter models that not only consider historical prices but also market news and trends. In this article, we’ll walk through a hands-on example using a random stock, showing how beginners can build a multi-output stock predictor with sentiment variance.
+
+Why AI + ML Fusion?
+Traditional stock prediction usually relies on historical price data. While this can capture trends and volatility, it ignores market sentiment — the collective mood of investors and analysts, often reflected in news headlines.
+
+By combining:
+
+Machine Learning (ML) for numerical patterns (Open, High, Close, Volume)
+Artificial Intelligence (AI) for understanding textual sentiment from news headlines
+we create a fusion model that can capture both quantitative and qualitative signals.
+
+Note: For simplicity and clarity in this tutorial, we have used raw sample data for historical stock prices and manually curated market news to compute sentiment scores. This approach is intended to illustrate the core concepts of AI + ML fusion in a straightforward way. In practice, you can enhance this workflow by integrating real-time data feeds and automated APIs to make the solution more scalable, dynamic, and extensible for production-grade applications.
+
+Google Colab example will give you a good start in the AI ML journey,

@@ -1,0 +1,37 @@
+# ============================
+# 🐍 Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+*.manifest
+*.spec
+.Python
+
+# ============================
+# 🧪 Virtual Environments
+# ============================
+venv/*
+venv*/*
+faiss_index/*
+vector_store/*
+venv_steel_dragon/
+venv_playwright/
+.env/
+.venv/
+env/
+ENV/
+env.bak/
+
+# ============================
+# 📦 Packaging & Build Tools
+# ===================
